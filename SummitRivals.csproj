@@ -8,7 +8,7 @@
     <StridePlatform Condition="'$(StridePlatform)' == ''">Windows</StridePlatform>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Stride.CommunityToolkit.Windows" Version="1.0.0-preview.70" Condition="'$(StridePlatform)' == 'Windows'" />
+    <PackageReference Include="Stride.CommunityToolkit" Version="1.0.0-preview.70" Condition="'$(StridePlatform)' == 'Windows'" />
     <PackageReference Include="Stride.CommunityToolkit.Linux" Version="1.0.0-preview.70" Condition="'$(StridePlatform)' == 'Linux'" />
     <PackageReference Include="Stride.CommunityToolkit.Bepu" Version="1.0.0-preview.70" />
     <None Update="Assets/**/*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
