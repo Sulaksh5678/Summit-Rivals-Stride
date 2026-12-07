@@ -1,0 +1,53 @@
+using System;
+using System.Diagnostics;
+using System.Drawing;
+using System.IO;
+using System.Linq;
+using System.Text.Json;
+using System.Windows.Forms;
+internal static class Launcher {
+ [STAThread] static void Main() {
+  ApplicationConfiguration.Initialize();
+  try { Run(); } catch(Exception e) { MessageBox.Show(e.ToString(),"Summit Rivals startup error"); }
+ }
+ static void Run() {
+  string root=AppContext.BaseDirectory, game=Path.Combine(root,"Game"), exe=Path.Combine(game,"SummitRivals.exe");
+  using var doc=JsonDocument.Parse(File.ReadAllText(Path.Combine(game,"Assets","catalog.json")));
+  var cars=doc.RootElement.GetProperty("Cars").EnumerateArray().Where(x=>x.GetProperty("Available").GetBoolean()).ToArray();
+  var maps=doc.RootElement.GetProperty("Maps").EnumerateArray().ToArray();
+  using var form=new Form {Text="SUMMIT RIVALS // STRIDE",ClientSize=new Size(900,560),StartPosition=FormStartPosition.CenterScreen,BackColor=Color.FromArgb(12,19,30),ForeColor=Color.White,FormBorderStyle=FormBorderStyle.FixedSingle,MaximizeBox=false,Font=new Font("Segoe UI",11)};
+  var accent=Color.FromArgb(61,216,240);
+  void Label(string s,int x,int y,int w,int h,float size,Color c){form.Controls.Add(new Label{Text=s,Location=new Point(x,y),Size=new Size(w,h),Font=new Font("Segoe UI",size),ForeColor=c});}
+  ComboBox Combo(int x,int y,int w,string[] values,int index){var c=new ComboBox{DropDownStyle=ComboBoxStyle.DropDownList,Location=new Point(x,y),Size=new Size(w,35),BackColor=Color.FromArgb(33,48,65),ForeColor=Color.White};c.Items.AddRange(values);c.SelectedIndex=Math.Clamp(index,0,values.Length-1);form.Controls.Add(c);return c;}
+  Label("SUMMIT RIVALS",28,15,840,56,30,Color.White);
+  Label("STRIDE EDITION / WINDOWS RELEASE",32,72,830,28,11,accent);
+  Label("01   GARAGE",32,112,400,26,12,accent);
+  var car=Combo(32,142,410,cars.Select(x=>x.GetProperty("Brand").GetString()+" / "+x.GetProperty("Name").GetString()).ToArray(),Array.FindIndex(cars,x=>x.GetProperty("Id").GetInt32()==6));
+  Label("02   COURSE",32,192,400,26,12,accent);
+  var map=Combo(32,222,410,maps.Select(x=>x.GetProperty("Name").GetString()!).ToArray(),Array.FindIndex(maps,x=>x.GetProperty("Id").GetInt32()==14));
+  Label("03   GRAPHICS",32,272,400,26,12,accent);
+  var quality=Combo(32,302,410,new[]{"LOW / 540p","MEDIUM / 720p","HIGH / 1080p","ULTRA / 1440p","EXTREME / 2160p"},1);
+  Label("FPS LIMIT",32,352,130,24,10,accent); Label("RIVALS",174,352,130,24,10,accent); Label("LAPS",316,352,130,24,10,accent);
+  int[] fpsValues={30,60,90,120,144,0};
+  var fps=Combo(32,380,125,new[]{"30","60","90","120","144","Unlimited"},1);
+  var rivals=Combo(174,380,125,new[]{"0","1","2","3"},3); var laps=Combo(316,380,126,new[]{"1","2","3","4","5"},1);
+  var vsync=new CheckBox{Text="VSync",Location=new Point(32,427),Size=new Size(130,30)};form.Controls.Add(vsync);
+  string img=Path.Combine(game,"Assets","UI","garage.jpg");
+  if(File.Exists(img)){var picture=new PictureBox{Location=new Point(466,112),Size=new Size(400,240),SizeMode=PictureBoxSizeMode.Zoom,Image=Image.FromFile(img)};form.Controls.Add(picture);form.FormClosed+=(s,e)=>picture.Image?.Dispose();}
+  var details=new Label{Location=new Point(466,365),Size=new Size(400,90),ForeColor=Color.White};form.Controls.Add(details);
+  void Refresh(){var c=cars[car.SelectedIndex];var m=maps[map.SelectedIndex];details.Text=c.GetProperty("Name").GetString()+" / "+Math.Round(c.GetProperty("TopSpeed").GetDouble()*3.6)+" km/h\n"+m.GetProperty("Theme").GetString()+" / "+Math.Round(m.GetProperty("Length").GetDouble())+" m";}
+  car.SelectedIndexChanged+=(s,e)=>Refresh();map.SelectedIndexChanged+=(s,e)=>Refresh();Refresh();
+  var start=new Button{Text="START RACE",Location=new Point(32,480),Size=new Size(834,58),BackColor=accent,ForeColor=Color.FromArgb(8,15,22),FlatStyle=FlatStyle.Flat,Font=new Font("Segoe UI",15,FontStyle.Bold)};form.Controls.Add(start);
+  start.Click+=async (s,e)=>{start.Enabled=false;try {
+    var info=new ProcessStartInfo(exe){WorkingDirectory=game,UseShellExecute=false,CreateNoWindow=true,RedirectStandardOutput=true,RedirectStandardError=true};
+    foreach(var a in new[]{"--car",cars[car.SelectedIndex].GetProperty("Id").GetInt32().ToString(),"--map",maps[map.SelectedIndex].GetProperty("Id").GetInt32().ToString(),"--quality",quality.SelectedIndex.ToString(),"--fps",fpsValues[fps.SelectedIndex].ToString(),"--opponents",rivals.SelectedIndex.ToString(),"--laps",(laps.SelectedIndex+1).ToString()})info.ArgumentList.Add(a);
+    if(vsync.Checked)info.ArgumentList.Add("--vsync");
+    using var p=Process.Start(info)??throw new InvalidOperationException("Game did not start.");
+    form.Hide();var stdout=p.StandardOutput.ReadToEndAsync();var stderr=p.StandardError.ReadToEndAsync();await p.WaitForExitAsync();
+    string logs=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"SummitRivalsStride");Directory.CreateDirectory(logs);
+    File.WriteAllText(Path.Combine(logs,"race-log.txt"),await stdout);File.WriteAllText(Path.Combine(logs,"race-errors.txt"),await stderr);
+    if(p.ExitCode!=0)MessageBox.Show("Race exited with code "+p.ExitCode+". Logs: "+logs,"Race diagnostic");
+  }catch(Exception ex){MessageBox.Show(ex.ToString(),"Race diagnostic");}finally{form.Show();start.Enabled=true;}};
+  Application.Run(form);
+ }
+}
