@@ -1,0 +1,71 @@
+name: Summit Rivals Windows Release
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '**.cs'
+      - '**.csproj'
+      - 'Assets/**'
+      - 'Tools/Launcher.cs.txt'
+      - '.github/workflows/windows-release.yml'
+permissions:
+  contents: read
+concurrency:
+  group: summit-rivals-windows-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  windows-release:
+    runs-on: windows-2022
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build native Stride game (self-contained)
+        shell: pwsh
+        run: |
+          $out = Join-Path $env:RUNNER_TEMP 'Summit-Rivals-Windows'
+          dotnet publish SummitRivals.csproj -c Release -r win-x64 --self-contained true -p:StridePlatform=Windows -p:PublishTrimmed=false -o "$out\Game"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Validate packaged assets
+        shell: pwsh
+        run: |
+          $game = Join-Path $env:RUNNER_TEMP 'Summit-Rivals-Windows\Game'
+          Push-Location $game
+          try {
+            & .\SummitRivals.exe --validate-assets
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          } finally { Pop-Location }
+      - name: Compile native garage EXE
+        shell: pwsh
+        run: |
+          $src = Join-Path $env:RUNNER_TEMP 'SummitLauncherSource'
+          $out = Join-Path $env:RUNNER_TEMP 'Summit-Rivals-Windows'
+          dotnet new winforms -n SummitRivals -o $src -f net10.0 --no-restore
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Copy-Item Tools/Launcher.cs.txt "$src\Program.cs" -Force
+          Remove-Item "$src\Form1*" -ErrorAction SilentlyContinue
+          dotnet publish "$src\SummitRivals.csproj" -c Release -r win-x64 --self-contained true -p:PublishTrimmed=false -o $out
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          if (!(Test-Path "$out\SummitRivals.exe") -or !(Test-Path "$out\Game\SummitRivals.exe")) { throw 'Required executables missing' }
+          Copy-Item Original-Credits.txt "$out\Original-Credits.txt"
+          @(
+            'SUMMIT RIVALS / STRIDE R1'
+            'Extract the entire archive, then double-click SummitRivals.exe.'
+            'No manual build, BAT script, or .NET SDK installation is required.'
+            'Windows x64 and a compatible graphics driver are required.'
+            'This release is a migration preview. Compilation and asset validation do not prove graphical gameplay or FPS.'
+            'Controls: A accelerate, Z brake/reverse, arrows steer, Z + arrow drift, R reset, P pause, Esc exit.'
+          ) | Set-Content "$out\Readme.txt"
+      - name: Upload playable Windows package
+        uses: actions/upload-artifact@v4
+        with:
+          name: Summit-Rivals-Windows-x64
+          path: ${{ runner.temp }}/Summit-Rivals-Windows/
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 1
