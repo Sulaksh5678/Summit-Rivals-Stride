@@ -1,0 +1,9 @@
+SUMMIT RIVALS - STRIDE MIGRATION R1 (SOURCE PREVIEW, NOT A PREBUILT EXE)
+1. Extract the entire ZIP to a local folder.
+2. Install Microsoft .NET 10 x64 SDK and Visual C++ 2015-2022 x64 Redistributable.
+3. Double-click Build-Windows.bat. First build needs Internet to restore Stride dependencies.
+4. Double-click Launch-Windows.bat to open the garage launcher. If your PowerShell policy blocks the script, run the command-line example below instead (no policy change required).
+5. To launch without GUI: Launch-Windows.bat --car 6 --map 14 --quality 2 --fps 120 --opponents 3
+6. A accelerate, Z brake/reverse, arrows steer, Z+arrow drift, R recover, P pause, F5 restart, M mute, Esc exit.
+7. If build fails, build-log.txt records the output. Runtime output is race-log.txt / race-errors.txt.
+Do not delete your original V30 Godot game. This source migration has NOT been compiled or run in the current environment.

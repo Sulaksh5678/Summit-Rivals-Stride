@@ -1,0 +1,4 @@
+Summit Rivals V30 for Windows
+Extract the entire ZIP and open Summit-Rivals-V30.exe. Keep the PCK beside the EXE.
+A accelerates. Z brakes and reverses. Left and Right arrows steer. Z + Left or Right drifts at speed. Blue pads boost automatically. Space uses your starting charge.
+Garage upgrades apply in solo racing.

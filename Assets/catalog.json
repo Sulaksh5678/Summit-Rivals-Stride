@@ -1,0 +1,1007 @@
+{
+  "Cars": [
+    {
+      "Id": 0,
+      "Name": "Tourbillon",
+      "Brand": "BUGATTI",
+      "Acceleration": 16.8,
+      "TopSpeed": 89,
+      "Grip": 1.22,
+      "Radius": 0.36,
+      "Paint": "247be3",
+      "HalfWidth": 1.2,
+      "HalfLength": 2.21,
+      "Wheels": [
+        [
+          -0.99,
+          0.36,
+          -1.43,
+          0.36
+        ],
+        [
+          0.99,
+          0.36,
+          -1.43,
+          0.36
+        ],
+        [
+          -0.99,
+          0.36,
+          1.43,
+          0.36
+        ],
+        [
+          0.99,
+          0.36,
+          1.43,
+          0.36
+        ]
+      ],
+      "Available": false
+    },
+    {
+      "Id": 1,
+      "Name": "Jesko Absolut",
+      "Brand": "KOENIGSEGG",
+      "Acceleration": 17.3,
+      "TopSpeed": 92,
+      "Grip": 1.18,
+      "Radius": 0.35,
+      "Paint": "e4e8ec",
+      "HalfWidth": 1.22,
+      "HalfLength": 2.18,
+      "Wheels": [
+        [
+          -1.01,
+          0.35,
+          -1.4,
+          0.35
+        ],
+        [
+          1.01,
+          0.35,
+          -1.4,
+          0.35
+        ],
+        [
+          -1.01,
+          0.35,
+          1.4,
+          0.35
+        ],
+        [
+          1.01,
+          0.35,
+          1.4,
+          0.35
+        ]
+      ],
+      "Available": false
+    },
+    {
+      "Id": 2,
+      "Name": "SF1000",
+      "Brand": "FERRARI",
+      "Acceleration": 17.3,
+      "TopSpeed": 89,
+      "Grip": 1.3,
+      "Radius": 0.34788,
+      "Paint": "d51522",
+      "HalfWidth": 1.019467,
+      "HalfLength": 2.74,
+      "Wheels": [
+        [
+          -0.799344,
+          0.335939,
+          -1.552217,
+          0.335939
+        ],
+        [
+          0.798657,
+          0.335939,
+          -1.552217,
+          0.335939
+        ],
+        [
+          -0.779035,
+          0.359822,
+          1.929615,
+          0.359822
+        ],
+        [
+          0.778348,
+          0.359822,
+          1.929615,
+          0.359822
+        ]
+      ],
+      "Available": true
+    },
+    {
+      "Id": 3,
+      "Name": "Temerario",
+      "Brand": "LAMBORGHINI",
+      "Acceleration": 15.8,
+      "TopSpeed": 81,
+      "Grip": 1.22,
+      "Radius": 0.35,
+      "Paint": "ffd23f",
+      "HalfWidth": 1.17,
+      "HalfLength": 2.1,
+      "Wheels": [
+        [
+          -0.96,
+          0.35,
+          -1.32,
+          0.35
+        ],
+        [
+          0.96,
+          0.35,
+          -1.32,
+          0.35
+        ],
+        [
+          -0.96,
+          0.35,
+          1.32,
+          0.35
+        ],
+        [
+          0.96,
+          0.35,
+          1.32,
+          0.35
+        ]
+      ],
+      "Available": false
+    },
+    {
+      "Id": 4,
+      "Name": "MP4/5",
+      "Brand": "MCLAREN",
+      "Acceleration": 15.8,
+      "TopSpeed": 83,
+      "Grip": 1.3,
+      "Radius": 0.328935,
+      "Paint": "ed3522",
+      "HalfWidth": 1.083354,
+      "HalfLength": 2.21,
+      "Wheels": [
+        [
+          -0.862934,
+          0.318919,
+          -1.2298,
+          0.318919
+        ],
+        [
+          0.862934,
+          0.318919,
+          -1.2298,
+          0.318919
+        ],
+        [
+          -0.58404,
+          0.338951,
+          1.647262,
+          0.338951
+        ],
+        [
+          0.58404,
+          0.338951,
+          1.647262,
+          0.338951
+        ]
+      ],
+      "Available": true
+    },
+    {
+      "Id": 5,
+      "Name": "AMG ONE",
+      "Brand": "MERCEDES-AMG",
+      "Acceleration": 15.8,
+      "TopSpeed": 80,
+      "Grip": 1.27,
+      "Radius": 0.34,
+      "Paint": "b6c8c9",
+      "HalfWidth": 1.17,
+      "HalfLength": 2.15,
+      "Wheels": [
+        [
+          -0.96,
+          0.34,
+          -1.37,
+          0.34
+        ],
+        [
+          0.96,
+          0.34,
+          -1.37,
+          0.34
+        ],
+        [
+          -0.96,
+          0.34,
+          1.37,
+          0.34
+        ],
+        [
+          0.96,
+          0.34,
+          1.37,
+          0.34
+        ]
+      ],
+      "Available": false
+    },
+    {
+      "Id": 6,
+      "Name": "Revuelto",
+      "Brand": "LAMBORGHINI",
+      "Acceleration": 15.8,
+      "TopSpeed": 81,
+      "Grip": 1.23,
+      "Radius": 0.35,
+      "Paint": "69c00d",
+      "HalfWidth": 1.0896,
+      "HalfLength": 2.3976,
+      "Wheels": [
+        [
+          0.835863,
+          0.342559,
+          -1.350379,
+          0.345708
+        ],
+        [
+          -0.835863,
+          0.342559,
+          -1.350379,
+          0.345708
+        ],
+        [
+          0.815316,
+          0.352492,
+          1.317051,
+          0.353712
+        ],
+        [
+          -0.814609,
+          0.353949,
+          1.318501,
+          0.354958
+        ]
+      ],
+      "Available": true
+    },
+    {
+      "Id": 7,
+      "Name": "SF90 Stradale",
+      "Brand": "FERRARI",
+      "Acceleration": 16.0,
+      "TopSpeed": 82,
+      "Grip": 1.24,
+      "Radius": 0.34,
+      "Paint": "c10c16",
+      "HalfWidth": 1.005636,
+      "HalfLength": 2.391735,
+      "Wheels": [
+        [
+          -0.832527,
+          0.340813,
+          -1.312116,
+          0.344085
+        ],
+        [
+          0.822973,
+          0.340813,
+          -1.312116,
+          0.344085
+        ],
+        [
+          -0.820527,
+          0.340338,
+          1.337692,
+          0.343563
+        ],
+        [
+          0.810973,
+          0.340338,
+          1.337692,
+          0.343563
+        ]
+      ],
+      "Available": true
+    },
+    {
+      "Id": 8,
+      "Name": "911 GT3 RS",
+      "Brand": "PORSCHE",
+      "Acceleration": 14.8,
+      "TopSpeed": 75,
+      "Grip": 1.28,
+      "Radius": 0.34,
+      "Paint": "e8edf0",
+      "HalfWidth": 1.104868,
+      "HalfLength": 2.3088,
+      "Wheels": [
+        [
+          0.844569,
+          0.33672,
+          -1.2432,
+          0.33672
+        ],
+        [
+          -0.845991,
+          0.33672,
+          -1.2432,
+          0.336517
+        ],
+        [
+          0.844569,
+          0.33672,
+          1.1568,
+          0.33696
+        ],
+        [
+          -0.845511,
+          0.33672,
+          1.1568,
+          0.33696
+        ]
+      ],
+      "Available": true
+    },
+    {
+      "Id": 9,
+      "Name": "Corvette C7 Grand Sport",
+      "Brand": "CHEVROLET",
+      "Acceleration": 14.2,
+      "TopSpeed": 76,
+      "Grip": 1.23,
+      "Radius": 0.333782,
+      "Paint": "dce1e8",
+      "HalfWidth": 1.086744,
+      "HalfLength": 2.26,
+      "Wheels": [
+        [
+          -0.820661,
+          0.327033,
+          -1.307657,
+          0.327033
+        ],
+        [
+          0.820661,
+          0.327033,
+          -1.306304,
+          0.327033
+        ],
+        [
+          -0.805326,
+          0.341509,
+          1.376976,
+          0.341509
+        ],
+        [
+          0.807306,
+          0.339554,
+          1.378328,
+          0.339554
+        ]
+      ],
+      "Available": true
+    },
+    {
+      "Id": 10,
+      "Name": "Camaro Z/28",
+      "Brand": "CHEVROLET",
+      "Acceleration": 12.8,
+      "TopSpeed": 75,
+      "Grip": 1.2,
+      "Radius": 0.347502,
+      "Paint": "e5b525",
+      "HalfWidth": 1.108432,
+      "HalfLength": 2.455,
+      "Wheels": [
+        [
+          -0.865802,
+          0.347502,
+          -1.421082,
+          0.347502
+        ],
+        [
+          0.876353,
+          0.347502,
+          -1.435548,
+          0.347502
+        ],
+        [
+          -0.876354,
+          0.347502,
+          1.385663,
+          0.347502
+        ],
+        [
+          0.876353,
+          0.347502,
+          1.34617,
+          0.347502
+        ]
+      ],
+      "Available": true
+    },
+    {
+      "Id": 11,
+      "Name": "T Roadster",
+      "Brand": "TESLA",
+      "Acceleration": 16.1,
+      "TopSpeed": 84,
+      "Grip": 1.22,
+      "Radius": 0.330514,
+      "Paint": "b51e31",
+      "HalfWidth": 0.929224,
+      "HalfLength": 2.12,
+      "Wheels": [
+        [
+          -0.763688,
+          0.330514,
+          -1.212507,
+          0.330514
+        ],
+        [
+          0.763627,
+          0.330514,
+          -1.212507,
+          0.330514
+        ],
+        [
+          -0.763688,
+          0.330514,
+          1.396864,
+          0.330514
+        ],
+        [
+          0.763627,
+          0.330514,
+          1.396864,
+          0.330514
+        ]
+      ],
+      "Available": true
+    },
+    {
+      "Id": 12,
+      "Name": "P1 GTR 2015",
+      "Brand": "MCLAREN",
+      "Acceleration": 15.8,
+      "TopSpeed": 83,
+      "Grip": 1.28,
+      "Radius": 0.331447,
+      "Paint": "e9a12e",
+      "HalfWidth": 1.047616,
+      "HalfLength": 2.4,
+      "Wheels": [
+        [
+          -0.749294,
+          0.331447,
+          -1.241006,
+          0.331447
+        ],
+        [
+          0.742228,
+          0.331447,
+          -1.278501,
+          0.331447
+        ],
+        [
+          -0.749293,
+          0.331447,
+          1.451213,
+          0.331447
+        ],
+        [
+          0.742228,
+          0.331447,
+          1.413718,
+          0.331447
+        ]
+      ],
+      "Available": true
+    },
+    {
+      "Id": 13,
+      "Name": "Bugatti (uploaded)",
+      "Brand": "BUGATTI",
+      "Acceleration": 16.4,
+      "TopSpeed": 84,
+      "Grip": 1.21,
+      "Radius": 0.346376,
+      "Paint": "247be3",
+      "HalfWidth": 1.116387,
+      "HalfLength": 2.302435,
+      "Wheels": [
+        [
+          -0.832049,
+          0.337059,
+          -1.312403,
+          0.337059
+        ],
+        [
+          0.862076,
+          0.337059,
+          -1.313724,
+          0.337059
+        ],
+        [
+          -0.879643,
+          0.355692,
+          1.25494,
+          0.355692
+        ],
+        [
+          0.801027,
+          0.355692,
+          1.290616,
+          0.355692
+        ]
+      ],
+      "Available": true
+    },
+    {
+      "Id": 14,
+      "Name": "Utopia",
+      "Brand": "PAGANI",
+      "Acceleration": 15.7,
+      "TopSpeed": 81,
+      "Grip": 1.23,
+      "Radius": 0.35,
+      "Paint": "c5b28e",
+      "HalfWidth": 1.2,
+      "HalfLength": 2.17,
+      "Wheels": [
+        [
+          -0.99,
+          0.35,
+          -1.39,
+          0.35
+        ],
+        [
+          0.99,
+          0.35,
+          -1.39,
+          0.35
+        ],
+        [
+          -0.99,
+          0.35,
+          1.39,
+          0.35
+        ],
+        [
+          0.99,
+          0.35,
+          1.39,
+          0.35
+        ]
+      ],
+      "Available": false
+    },
+    {
+      "Id": 15,
+      "Name": "Valkyrie",
+      "Brand": "ASTON MARTIN",
+      "Acceleration": 16.5,
+      "TopSpeed": 86,
+      "Grip": 1.29,
+      "Radius": 0.35,
+      "Paint": "328c76",
+      "HalfWidth": 1.17,
+      "HalfLength": 2.21,
+      "Wheels": [
+        [
+          -0.96,
+          0.35,
+          -1.43,
+          0.35
+        ],
+        [
+          0.96,
+          0.35,
+          -1.43,
+          0.35
+        ],
+        [
+          -0.96,
+          0.35,
+          1.43,
+          0.35
+        ],
+        [
+          0.96,
+          0.35,
+          1.43,
+          0.35
+        ]
+      ],
+      "Available": false
+    },
+    {
+      "Id": 16,
+      "Name": "GT3 RS Manthey",
+      "Brand": "PORSCHE",
+      "Acceleration": 15.1,
+      "TopSpeed": 76,
+      "Grip": 1.3,
+      "Radius": 0.34,
+      "Paint": "ded3c7",
+      "HalfWidth": 1.17,
+      "HalfLength": 1.99,
+      "Wheels": [
+        [
+          -0.96,
+          0.34,
+          -1.21,
+          0.34
+        ],
+        [
+          0.96,
+          0.34,
+          -1.21,
+          0.34
+        ],
+        [
+          -0.96,
+          0.34,
+          1.21,
+          0.34
+        ],
+        [
+          0.96,
+          0.34,
+          1.21,
+          0.34
+        ]
+      ],
+      "Available": false
+    },
+    {
+      "Id": 17,
+      "Name": "Concept B24",
+      "Brand": "AUDI",
+      "Acceleration": 14.9,
+      "TopSpeed": 78,
+      "Grip": 1.24,
+      "Radius": 0.3693,
+      "Paint": "9caebf",
+      "HalfWidth": 1.035985,
+      "HalfLength": 2.245,
+      "Wheels": [
+        [
+          -0.862692,
+          0.3693,
+          -1.338464,
+          0.3693
+        ],
+        [
+          0.862692,
+          0.3693,
+          -1.338464,
+          0.3693
+        ],
+        [
+          -0.855212,
+          0.3693,
+          1.270985,
+          0.3693
+        ],
+        [
+          0.855212,
+          0.3693,
+          1.270985,
+          0.3693
+        ]
+      ],
+      "Available": true
+    },
+    {
+      "Id": 18,
+      "Name": "Custom GT",
+      "Brand": "UPLOADED MODEL",
+      "Acceleration": 14.6,
+      "TopSpeed": 76,
+      "Grip": 1.21,
+      "Radius": 0.359669,
+      "Paint": "2266b9",
+      "HalfWidth": 1.03646,
+      "HalfLength": 2.428634,
+      "Wheels": [
+        [
+          -0.788062,
+          0.359669,
+          -1.470612,
+          0.359669
+        ],
+        [
+          0.788061,
+          0.359669,
+          -1.470612,
+          0.359669
+        ],
+        [
+          -0.788062,
+          0.359669,
+          1.26517,
+          0.359669
+        ],
+        [
+          0.788062,
+          0.359669,
+          1.26517,
+          0.359669
+        ]
+      ],
+      "Available": true
+    },
+    {
+      "Id": 19,
+      "Name": "GT-R Nismo",
+      "Brand": "NISSAN",
+      "Acceleration": 14.7,
+      "TopSpeed": 76,
+      "Grip": 1.22,
+      "Radius": 0.35,
+      "Paint": "d2d6dc",
+      "HalfWidth": 1.2,
+      "HalfLength": 2.17,
+      "Wheels": [
+        [
+          -0.99,
+          0.35,
+          -1.39,
+          0.35
+        ],
+        [
+          0.99,
+          0.35,
+          -1.39,
+          0.35
+        ],
+        [
+          -0.99,
+          0.35,
+          1.39,
+          0.35
+        ],
+        [
+          0.99,
+          0.35,
+          1.39,
+          0.35
+        ]
+      ],
+      "Available": false
+    }
+  ],
+  "Maps": [
+    {
+      "Id": 0,
+      "Name": "Tokyo Sakura Express",
+      "Theme": "SPRING / JAPANESE HIGHWAY",
+      "Length": 4250,
+      "Width": 9.5,
+      "Grip": 0.96,
+      "Loop": false,
+      "Imported": false,
+      "Sky": "fff1e2",
+      "Horizon": "a9bfd0",
+      "Surface": "forest"
+    },
+    {
+      "Id": 1,
+      "Name": "Dubai Desert Freeway",
+      "Theme": "SUNNY / DESERT CITY",
+      "Length": 4800,
+      "Width": 10,
+      "Grip": 0.99,
+      "Loop": false,
+      "Imported": false,
+      "Sky": "ffdfb0",
+      "Horizon": "d8bda3",
+      "Surface": "sand"
+    },
+    {
+      "Id": 2,
+      "Name": "Swiss Snow Autobahn",
+      "Theme": "WINTER / SNOW HIGHWAY",
+      "Length": 4100,
+      "Width": 9,
+      "Grip": 0.78,
+      "Loop": false,
+      "Imported": false,
+      "Sky": "e7f1ff",
+      "Horizon": "b8c7d5",
+      "Surface": "snow"
+    },
+    {
+      "Id": 3,
+      "Name": "Monaco Riviera",
+      "Theme": "SUMMER / COASTAL HIGHWAY",
+      "Length": 4450,
+      "Width": 9,
+      "Grip": 0.97,
+      "Loop": false,
+      "Imported": false,
+      "Sky": "ffe9cf",
+      "Horizon": "a6c1cc",
+      "Surface": "coast"
+    },
+    {
+      "Id": 4,
+      "Name": "London Rainway",
+      "Theme": "RAIN / URBAN MOTORWAY",
+      "Length": 4700,
+      "Width": 10,
+      "Grip": 0.88,
+      "Loop": false,
+      "Imported": false,
+      "Sky": "ced9ed",
+      "Horizon": "8898aa",
+      "Surface": "grass"
+    },
+    {
+      "Id": 5,
+      "Name": "Los Angeles Sunset",
+      "Theme": "AUTUMN / CITY FREEWAY",
+      "Length": 4900,
+      "Width": 10,
+      "Grip": 0.98,
+      "Loop": false,
+      "Imported": false,
+      "Sky": "ffcf9d",
+      "Horizon": "b6a7ab",
+      "Surface": "grass"
+    },
+    {
+      "Id": 6,
+      "Name": "Kyoto Imperial Route",
+      "Theme": "SPRING / TEMPLE HIGHWAY",
+      "Length": 4400,
+      "Width": 9.5,
+      "Grip": 0.96,
+      "Loop": false,
+      "Imported": false,
+      "Sky": "fff0dd",
+      "Horizon": "aeb8cf",
+      "Surface": "forest"
+    },
+    {
+      "Id": 7,
+      "Name": "Nordic Midnight Express",
+      "Theme": "SNOW / TWILIGHT MOTORWAY",
+      "Length": 4550,
+      "Width": 9.5,
+      "Grip": 0.83,
+      "Loop": false,
+      "Imported": false,
+      "Sky": "b2caff",
+      "Horizon": "74849e",
+      "Surface": "snow"
+    },
+    {
+      "Id": 8,
+      "Name": "Sakura Grand Prix",
+      "Theme": "JAPAN / CLOSED CIRCUIT",
+      "Length": 1558,
+      "Width": 9.5,
+      "Grip": 1.02,
+      "Loop": true,
+      "Imported": false,
+      "Sky": "ffe6cd",
+      "Horizon": "c7a9b3",
+      "Surface": "forest"
+    },
+    {
+      "Id": 9,
+      "Name": "Salt Range Raceway",
+      "Theme": "PAKISTAN / CLOSED CIRCUIT",
+      "Length": 1462,
+      "Width": 10.0,
+      "Grip": 1.0,
+      "Loop": true,
+      "Imported": false,
+      "Sky": "ffe2ae",
+      "Horizon": "cdb397",
+      "Surface": "sand"
+    },
+    {
+      "Id": 10,
+      "Name": "QMS Mountain Challenge",
+      "Theme": "IMPORTED / POINT TO POINT",
+      "Length": 1106.0,
+      "Width": 6.8,
+      "Grip": 0.98,
+      "Loop": false,
+      "Imported": true,
+      "Sky": "fff1e2",
+      "Horizon": "a9bfd0",
+      "Surface": "forest"
+    },
+    {
+      "Id": 11,
+      "Name": "YDFX Grand Tour",
+      "Theme": "IMPORTED / POINT TO POINT",
+      "Length": 1354.0,
+      "Width": 7.0,
+      "Grip": 0.98,
+      "Loop": false,
+      "Imported": true,
+      "Sky": "fff1e2",
+      "Horizon": "a9bfd0",
+      "Surface": "sand"
+    },
+    {
+      "Id": 12,
+      "Name": "Snowy Mountain Hairpin",
+      "Theme": "IMPORTED / SNOW ROAD",
+      "Length": 268.0,
+      "Width": 6.4,
+      "Grip": 0.86,
+      "Loop": false,
+      "Imported": true,
+      "Sky": "e7f1ff",
+      "Horizon": "b8c7d5",
+      "Surface": "snow"
+    },
+    {
+      "Id": 13,
+      "Name": "XSBN Forest Run",
+      "Theme": "IMPORTED / POINT TO POINT",
+      "Length": 998.0,
+      "Width": 6.8,
+      "Grip": 0.98,
+      "Loop": false,
+      "Imported": true,
+      "Sky": "fff1e2",
+      "Horizon": "a9bfd0",
+      "Surface": "forest"
+    },
+    {
+      "Id": 14,
+      "Name": "Drive for Speed Raceway",
+      "Theme": "IMPORTED / POINT TO POINT",
+      "Length": 2682.0,
+      "Width": 5.7,
+      "Grip": 0.98,
+      "Loop": false,
+      "Imported": true,
+      "Sky": "fff1e2",
+      "Horizon": "a9bfd0",
+      "Surface": "grass"
+    },
+    {
+      "Id": 15,
+      "Name": "YLC Scenic Challenge",
+      "Theme": "IMPORTED / POINT TO POINT",
+      "Length": 1150.0,
+      "Width": 6.8,
+      "Grip": 0.98,
+      "Loop": false,
+      "Imported": true,
+      "Sky": "fff1e2",
+      "Horizon": "a9bfd0",
+      "Surface": "coast"
+    },
+    {
+      "Id": 16,
+      "Name": "QHMJ Grand Mountain",
+      "Theme": "IMPORTED / POINT TO POINT",
+      "Length": 2208.0,
+      "Width": 7.0,
+      "Grip": 0.98,
+      "Loop": false,
+      "Imported": true,
+      "Sky": "fff1e2",
+      "Horizon": "a9bfd0",
+      "Surface": "forest"
+    }
+  ]
+}

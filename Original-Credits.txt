@@ -1,0 +1,33 @@
+Summit Rivals asset credits
+
+Photographic terrain materials and sky panoramas are adapted from Poly Haven CC0 assets.
+https://polyhaven.com/license
+
+https://polyhaven.com/a/forest_floor
+https://polyhaven.com/a/rocky_terrain_02
+https://polyhaven.com/a/snow_01
+https://polyhaven.com/a/aerial_grass_rock
+https://polyhaven.com/a/aerial_rocks_02
+https://polyhaven.com/a/gravel_floor
+https://polyhaven.com/a/coast_sand_01
+https://polyhaven.com/a/brown_mud
+https://polyhaven.com/a/alps_field
+https://polyhaven.com/a/drakensberg_solitary_mountain
+https://polyhaven.com/a/orbita
+https://polyhaven.com/a/table_mountain_2
+https://polyhaven.com/a/rolling_hills
+
+Barlow and Barlow Condensed by the Barlow Project Authors. SIL Open Font License 1.1. See the font licenses alongside the font files.
+
+Vehicle geometry, rally signage, trees, track layouts, music and synthesised engine sounds were created for Summit Rivals.
+
+Sakura Grand Prix and Salt Range Raceway are original circuit layouts for Summit Rivals.
+Grandstands, billboards and checkered flags are adapted from Racing Kit (1.2) by Kenney (CC0).
+https://kenney.nl/assets/racing-kit
+
+V14 map scenery from seven user-supplied GLB files; original asset rights remain with owners. Redistribution rights not verified. New playable routes, connectors and collision ribbons are reconstructed from the supplied scenery; city model is corridor-optimized.
+
+Road mesh and collision workflow adapted for Godot 3 from Godot Road Generator, Moo-Ack! Productions (MIT).
+
+Engine idle recording: RutgerMuller, Car Ignition Key - Engine Starting Running Idle 2.wav, CC0 1.0. https://freesound.org/people/RutgerMuller/sounds/50898/
+Garage background: original generated artwork. Garage track: user-supplied MALEMO Super Slowed audio.

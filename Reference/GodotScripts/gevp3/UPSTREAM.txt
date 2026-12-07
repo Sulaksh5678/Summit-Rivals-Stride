@@ -1,0 +1,2 @@
+Godot Easy Vehicle Physics by DAShoe1. https://github.com/DAShoe1/Godot-Easy-Vehicle-Physics
+Modified for Godot 3.6.3 and Summit Rivals. Original license and copyright notices retained.

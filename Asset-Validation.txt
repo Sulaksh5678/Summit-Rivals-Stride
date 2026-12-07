@@ -1,0 +1,13 @@
+car vertices: 1,995,227
+car triangles: 3,920,900
+car variants: 21
+prop meshes: 6
+terrain strips: 10
+road/terrain rows: 47,164
+race tracks: 17
+scenery batches: 136
+scenery triangles: 513,942
+imported map packs: 7
+runtime audio clips: 7
+selectable cars: 12
+PASS: structural data checks (not engine compilation or visual tests).
